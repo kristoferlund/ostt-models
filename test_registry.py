@@ -43,7 +43,12 @@ class RegistryTests(unittest.TestCase):
 
     def test_english_models_do_not_advertise_multilingual_support(self):
         for model in self.current["models"]:
-            if model["id"].endswith(".en") or model["id"] == "distil-large-v3.5":
+            if (
+                model["id"].endswith(".en")
+                or model["id"] == "distil-large-v3.5"
+                or "-en-" in model["id"]
+                or model["provider_id"] == "moonshine"
+            ):
                 self.assertEqual(model["languages"], ["en"], model["id"])
 
     def test_pianissimo_uses_parakeet_and_language_specific_recommended_gguf(self):
