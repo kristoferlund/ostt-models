@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-05",
+  "updated": "2026-12-03",
   "models": [
     {
       "id": "tiny",
@@ -365,6 +365,45 @@
       "sha256": "feb5951ae694a62cfeb81fb501f6cfa8cc50d96bcddb1e4e8215f7006bac23a2",
       "category": "regional",
       "group_id": "nbailab"
+    },
+    {
+      "id": "fi-whisper-tiny",
+      "provider_id": "whisper",
+      "name": "Finnish Whisper Tiny",
+      "description": "Finnish Whisper tiny model by Finnish-NLP. Smallest and fastest Finnish model; less accurate than the larger ones.",
+      "languages": ["fi"],
+      "size_mb": 75,
+      "url": "https://huggingface.co/Finnish-NLP/Finnish-finetuned-whisper-models-ggml-format/resolve/c58924b6deb4438756b3d38ecd67d65bdf20298d/ggml-model-fi-tiny.bin",
+      "recommended_hardware": "Any supported machine. Lowest memory and CPU requirements.",
+      "sha256": "41cf309b7f50523cfca724ae90924fcd0e4794205de57a66abc3cce627103ce8",
+      "category": "regional",
+      "group_id": "finnish-nlp"
+    },
+    {
+      "id": "fi-whisper-medium",
+      "provider_id": "whisper",
+      "name": "Finnish Whisper Medium",
+      "description": "Finnish Whisper medium model by Finnish-NLP. Good accuracy for Finnish at a moderate size.",
+      "languages": ["fi"],
+      "size_mb": 1463,
+      "url": "https://huggingface.co/Finnish-NLP/Finnish-finetuned-whisper-models-ggml-format/resolve/c58924b6deb4438756b3d38ecd67d65bdf20298d/ggml-model-fi-medium.bin",
+      "recommended_hardware": "8GB+ RAM recommended. Usable on CPU; faster with GPU acceleration.",
+      "sha256": "a0d1126381bebc9155e6a06a36ae4bf8e87abd02eacf73fff1593719a7d6c739",
+      "category": "regional",
+      "group_id": "finnish-nlp"
+    },
+    {
+      "id": "fi-whisper-large-v3",
+      "provider_id": "whisper",
+      "name": "Finnish Whisper Large v3",
+      "description": "Finnish Whisper large-v3 model by Finnish-NLP. Best Finnish accuracy: about 8% word error rate on Common Voice and FLEURS, against about 10% for standard Whisper large-v3.",
+      "languages": ["fi"],
+      "size_mb": 2952,
+      "url": "https://huggingface.co/Finnish-NLP/Finnish-finetuned-whisper-models-ggml-format/resolve/c58924b6deb4438756b3d38ecd67d65bdf20298d/ggml-model-fi-large-v3.bin",
+      "recommended_hardware": "16GB+ RAM minimum; 32GB+ RAM or GPU acceleration recommended.",
+      "sha256": "89536e66c7b521189b55cd010c71faf50c447d281a38cf3f6ba616a5f4b78d2e",
+      "category": "regional",
+      "group_id": "finnish-nlp"
     }
   ]
 }
