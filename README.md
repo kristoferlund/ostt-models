@@ -21,9 +21,15 @@ Default local model registry for [OSTT](https://ostt.app). Models in this reposi
 | `recommended_hardware` | Hardware guidance for running the model        |
 | `sha256`             | SHA-256 of the model file, verified against Hugging Face LFS metadata |
 | `category`           | `"canonical"` for upstream models, `"regional"` for localized models, `"community"` for third-party post-trained models |
-| `group_id`           | Logical group for UI organisation (`ggerganov`, `distil-whisper`, `kblab`, `nbailab`, `parakeet`) |
+| `group_id`           | Logical group for UI organisation (`ggerganov`, `distil-whisper`, `kblab`, `nbailab`, `finnish-nlp`, `parakeet`) |
 
 Models are grouped by publisher and model family, with compact alternatives after the full-precision models.
+
+## Finnish Whisper (2026-12-03)
+
+Added Finnish-NLP's Finnish Whisper fine-tunes as `whisper/fi-whisper-tiny`, `whisper/fi-whisper-medium` and `whisper/fi-whisper-large-v3`. The files are the publisher's own whisper.cpp conversions in [Finnish-NLP/Finnish-finetuned-whisper-models-ggml-format](https://huggingface.co/Finnish-NLP/Finnish-finetuned-whisper-models-ggml-format), under Apache-2.0, with pinned revisions and SHA-256 values from Hugging Face LFS metadata. They are Whisper models, so they are in both `models-v2.json` and `models.json`.
+
+The large-v3 model card ([Finnish-NLP/whisper-large-finnish-v3](https://huggingface.co/Finnish-NLP/whisper-large-finnish-v3)) reports 8.23% WER on Common Voice 11 and 8.21% on FLEURS, against 10.42% and 10.20% for OpenAI's Whisper large-v3 (normalized text). No WER is published for the tiny and medium files. The tiny model was run with OSTT on a Finnish spoken-Wikipedia clip; the medium and large-v3 headers were checked to be standard whisper.cpp files, with large-v3 matching the shape of the canonical large-v3. Set `language=fi` for best results.
 
 ## Klang Pianissimo (2026-11-05)
 
