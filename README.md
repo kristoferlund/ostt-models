@@ -4,7 +4,7 @@ Default local model registry for [OSTT](https://ostt.app). Models in this reposi
 
 ## Files
 
-- `models-v2.json`: the registry read by current OSTT versions. Contains Whisper and Parakeet models.
+- `models-v2.json`: the registry read by current OSTT versions. Contains Whisper, Parakeet, Moonshine, and Voxtral models.
 - `models.json`: Whisper-only registry for older OSTT versions, which reject the whole file if any entry has a provider they do not know. Keep its Whisper entries in sync with `models-v2.json`, and never add other providers to it.
 
 ## JSON Schema
@@ -12,7 +12,7 @@ Default local model registry for [OSTT](https://ostt.app). Models in this reposi
 | Field                | Description                                       |
 |----------------------|---------------------------------------------------|
 | `id`                 | Unique model identifier                           |
-| `provider_id`        | Local transcription engine/provider (`whisper` or `parakeet`) |
+| `provider_id`        | Local transcription engine/provider (`whisper`, `parakeet`, `moonshine`, or `voxtral`) |
 | `name`               | Human-readable model name                         |
 | `description`        | Short description of the model                    |
 | `languages`          | Supported language codes (e.g. `["multi"]`, `["sv"]`) |
@@ -21,9 +21,19 @@ Default local model registry for [OSTT](https://ostt.app). Models in this reposi
 | `recommended_hardware` | Hardware guidance for running the model        |
 | `sha256`             | SHA-256 of the model file, verified against Hugging Face LFS metadata |
 | `category`           | `"canonical"` for upstream models, `"regional"` for localized models, `"community"` for third-party post-trained models |
-| `group_id`           | Logical group for UI organisation (`ggerganov`, `distil-whisper`, `kblab`, `nbailab`, `finnish-nlp`, `parakeet`) |
+| `group_id`           | Logical group for UI organisation (`ggerganov`, `distil-whisper`, `kblab`, `nbailab`, `finnish-nlp`, `parakeet`, `moonshine`, `voxtral`) |
+| `streaming`          | Optional boolean (`true` for streaming-capable local models; omitted or `false` otherwise) |
 
 Models are grouped by publisher and model family, with compact alternatives after the full-precision models.
+
+## Streaming Models (2026-12-04)
+
+Added streaming-capable GGUF models to `models-v2.json` across three engines supported by `transcribe.cpp` (`parakeet`, `moonshine`, and `voxtral`), each marked with `"streaming": true`:
+- **Parakeet / Nemotron**: `parakeet/nemotron-3.5-asr-streaming-0.6b` (28 languages), `parakeet/nemotron-labs-unified-asr-0.6b` (25 European languages), and `parakeet/nemotron-speech-streaming-en-0.6b` (English).
+- **Moonshine Streaming**: `moonshine/moonshine-streaming-tiny`, `moonshine/moonshine-streaming-small`, and `moonshine/moonshine-streaming-medium` (English).
+- **Voxtral Realtime**: `voxtral/voxtral-mini-4b-realtime-q4` and `voxtral/voxtral-mini-4b-realtime-q8` (13 languages, Apache-2.0).
+
+All entries are pinned to immutable `handy-computer` Hugging Face revisions with LFS SHA-256 verification. Older OSTT clients ignore unknown providers and unknown fields.
 
 ## Finnish Whisper (2026-12-03)
 

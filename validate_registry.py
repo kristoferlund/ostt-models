@@ -34,7 +34,12 @@ def validate(current, legacy):
                 raise ValueError(f"Unsafe or duplicate model ID: {model_id}")
             ids.add(model_id)
             provider = model["provider_id"]
-            extension = {"whisper": ".bin", "parakeet": ".gguf"}.get(provider)
+            extension = {
+                "whisper": ".bin",
+                "parakeet": ".gguf",
+                "moonshine": ".gguf",
+                "voxtral": ".gguf",
+            }.get(provider)
             if extension is None:
                 raise ValueError(f"{model_id}: unsupported provider {provider}")
             _, _, artifact = artifact_parts(model)
@@ -57,6 +62,8 @@ def validate(current, legacy):
                 raise ValueError(f"{model_id}: missing languages")
             if model["category"] not in {"canonical", "regional", "community"}:
                 raise ValueError(f"{model_id}: unsupported category")
+            if "streaming" in model and not isinstance(model["streaming"], bool):
+                raise ValueError(f"{model_id}: streaming must be a boolean")
 
     whisper = [model for model in current["models"] if model["provider_id"] == "whisper"]
     if legacy["models"] != whisper or current["updated"] != legacy["updated"]:

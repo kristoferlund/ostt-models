@@ -28,7 +28,8 @@ class RegistryTests(unittest.TestCase):
                 artifact_parts(self.current["models"][0])[1], "main"), "pinned"),
             ("sha256", None, "SHA-256"),
             ("id", "../escape", "Unsafe"),
-            ("provider_id", "moonshine", "unsupported provider"),
+            ("provider_id", "unknown-engine", "unsupported provider"),
+            ("streaming", "yes", "streaming must be a boolean"),
         ]:
             current = copy.deepcopy(self.current)
             current["models"][0][field] = value
@@ -57,6 +58,14 @@ class RegistryTests(unittest.TestCase):
                 self.assertEqual(repo, f"KlangAI/{model_id}-gguf")
                 self.assertEqual(filename, f"{model_id}-Q8_0.gguf")
                 self.assertIn(f"language={language}", model["description"])
+
+
+    def test_streaming_entries_use_supported_gguf_engines(self):
+        streaming = [model for model in self.current["models"] if model.get("streaming")]
+        self.assertGreaterEqual(len(streaming), 6)
+        for model in streaming:
+            self.assertIn(model["provider_id"], {"parakeet", "moonshine", "voxtral"})
+            self.assertTrue(model["url"].endswith(".gguf"), model["id"])
 
 
 if __name__ == "__main__":
