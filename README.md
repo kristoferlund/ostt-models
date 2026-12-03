@@ -21,7 +21,7 @@ Default local model registry for [OSTT](https://ostt.app). Models in this reposi
 | `recommended_hardware` | Hardware guidance for running the model        |
 | `sha256`             | SHA-256 of the model file, verified against Hugging Face LFS metadata |
 | `category`           | `"canonical"` for upstream models, `"regional"` for localized models, `"community"` for third-party post-trained models |
-| `group_id`           | Logical group for UI organisation (`ggerganov`, `distil-whisper`, `kblab`, `nbailab`, `finnish-nlp`, `parakeet`, `moonshine`, `voxtral`) |
+| `group_id`           | Logical group for UI organisation (`parakeet`, `ggerganov`, `distil-whisper`, `klang`, `kblab`, `nbailab`, `finnish-nlp`, `nemotron`, `moonshine`, `voxtral`) |
 | `streaming`          | Optional boolean (`true` for streaming-capable local models; omitted or `false` otherwise) |
 
 Models are grouped by publisher and model family, with compact alternatives after the full-precision models.

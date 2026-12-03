@@ -3,6 +3,114 @@
   "updated": "2026-12-04",
   "models": [
     {
+      "id": "parakeet-ultra",
+      "provider_id": "parakeet",
+      "name": "Parakeet Ultra",
+      "description": "Moondream's post-trained Parakeet TDT 0.6B v3. Supports 25 European languages with automatic language detection, punctuation and capitalization.",
+      "languages": [
+        "bg",
+        "cs",
+        "da",
+        "de",
+        "el",
+        "en",
+        "es",
+        "et",
+        "fi",
+        "fr",
+        "hr",
+        "hu",
+        "it",
+        "lt",
+        "lv",
+        "mt",
+        "nl",
+        "pl",
+        "pt",
+        "ro",
+        "ru",
+        "sk",
+        "sl",
+        "sv",
+        "uk"
+      ],
+      "size_mb": 707,
+      "url": "https://huggingface.co/handy-computer/parakeet-ultra-gguf/resolve/a1539be1b849ea7463b88343e5277b373d0c4ea9/parakeet-ultra-Q8_0.gguf",
+      "recommended_hardware": "Any supported machine. Fast on CPU; GPU acceleration optional.",
+      "sha256": "007a59761e9258779f189df396b50d12b83bb5b79e66df4b955c230d2f2a0a59",
+      "category": "community",
+      "group_id": "parakeet"
+    },
+    {
+      "id": "parakeet-tdt-0.6b-v3",
+      "provider_id": "parakeet",
+      "name": "Parakeet TDT 0.6B v3",
+      "description": "NVIDIA's multilingual Parakeet TDT 0.6B v3: 25 European languages with automatic language detection, punctuation and capitalization.",
+      "languages": [
+        "bg",
+        "cs",
+        "da",
+        "de",
+        "el",
+        "en",
+        "es",
+        "et",
+        "fi",
+        "fr",
+        "hr",
+        "hu",
+        "it",
+        "lt",
+        "lv",
+        "mt",
+        "nl",
+        "pl",
+        "pt",
+        "ro",
+        "ru",
+        "sk",
+        "sl",
+        "sv",
+        "uk"
+      ],
+      "size_mb": 706,
+      "url": "https://huggingface.co/handy-computer/parakeet-tdt-0.6b-v3-gguf/resolve/d8d8c32cb2017c57e5307767343e97870f8a7f53/parakeet-tdt-0.6b-v3-Q8_0.gguf",
+      "recommended_hardware": "Any supported machine. Fast on CPU; GPU acceleration optional.",
+      "sha256": "5859f77944efcd8eafa23a6350731960b2b55b2203df51f319665c807d802cc7",
+      "category": "canonical",
+      "group_id": "parakeet"
+    },
+    {
+      "id": "parakeet-tdt-0.6b-v2",
+      "provider_id": "parakeet",
+      "name": "Parakeet TDT 0.6B v2 (English)",
+      "description": "NVIDIA's English Parakeet TDT 0.6B v2. High-accuracy English transcription with punctuation and capitalization.",
+      "languages": [
+        "en"
+      ],
+      "size_mb": 696,
+      "url": "https://huggingface.co/handy-computer/parakeet-tdt-0.6b-v2-gguf/resolve/58239cf6d0ecb0af921e7936c1e5e0a8dba91dbb/parakeet-tdt-0.6b-v2-Q8_0.gguf",
+      "recommended_hardware": "Any supported machine. Fast on CPU; GPU acceleration optional.",
+      "sha256": "f0d0e99cebb6d3b83f1f7069b82b5d3c2e39a54545b0da039cb4bafd9c4e5caa",
+      "category": "canonical",
+      "group_id": "parakeet"
+    },
+    {
+      "id": "parakeet-tdt_ctc-110m",
+      "provider_id": "parakeet",
+      "name": "Parakeet TDT-CTC 110M (English)",
+      "description": "NVIDIA's small English Parakeet. Very fast with low memory use, at somewhat lower accuracy than the 0.6B models.",
+      "languages": [
+        "en"
+      ],
+      "size_mb": 130,
+      "url": "https://huggingface.co/handy-computer/parakeet-tdt_ctc-110m-gguf/resolve/1c3f0d5378fdd358905cc410a93ed9e64f52d170/parakeet-tdt_ctc-110m-Q8_0.gguf",
+      "recommended_hardware": "Any supported machine, including low-power laptops.",
+      "sha256": "7dd44c74a331d788a4e5f8b16913b3feb29ced22cf5613aad0e0f6cd30516296",
+      "category": "canonical",
+      "group_id": "parakeet"
+    },
+    {
       "id": "tiny",
       "provider_id": "whisper",
       "name": "Whisper Tiny",
@@ -241,6 +349,36 @@
       "sha256": "ec2498919b498c5f6b00041adb45650124b3cd9f26f545fffa8f5d11c28dcf26",
       "category": "community",
       "group_id": "distil-whisper"
+    },
+    {
+      "id": "pianissimo-da",
+      "provider_id": "parakeet",
+      "name": "Klang Pianissimo (Danish) Q8_0",
+      "description": "Klang AI's Danish fine-tune of Parakeet TDT 0.6B v3, in the publisher-recommended Q8_0 GGUF format. Supports punctuation and capitalization. Set language=da.",
+      "languages": [
+        "da"
+      ],
+      "size_mb": 706,
+      "url": "https://huggingface.co/KlangAI/pianissimo-da-gguf/resolve/8527d8f1b0ecbcc126692828801fdd98fb7864bd/pianissimo-da-Q8_0.gguf",
+      "recommended_hardware": "CPU or GPU on a supported machine. GPU acceleration optional.",
+      "sha256": "37ba52ff29ce3d03e202df15fc80cf41653918eceb97a28694bf7675918b0cfb",
+      "category": "regional",
+      "group_id": "klang"
+    },
+    {
+      "id": "pianissimo-sv",
+      "provider_id": "parakeet",
+      "name": "Klang Pianissimo (Swedish) Q8_0",
+      "description": "Klang AI's Swedish fine-tune of Parakeet TDT 0.6B v3, in the publisher-recommended Q8_0 GGUF format. Supports punctuation and capitalization. Set language=sv.",
+      "languages": [
+        "sv"
+      ],
+      "size_mb": 706,
+      "url": "https://huggingface.co/KlangAI/pianissimo-sv-gguf/resolve/3db1f0f9e0e8a26cf367416f5238420728332874/pianissimo-sv-Q8_0.gguf",
+      "recommended_hardware": "CPU or GPU on a supported machine. GPU acceleration optional.",
+      "sha256": "47bf6b32ee2ae7aa284815e08043b69cd3fc332ab7b532a7e7e854cae135da91",
+      "category": "regional",
+      "group_id": "klang"
     },
     {
       "id": "kb-whisper-tiny",
@@ -486,144 +624,6 @@
       "group_id": "finnish-nlp"
     },
     {
-      "id": "pianissimo-da",
-      "provider_id": "parakeet",
-      "name": "Klang Pianissimo (Danish) Q8_0",
-      "description": "Klang AI's Danish fine-tune of Parakeet TDT 0.6B v3, in the publisher-recommended Q8_0 GGUF format. Supports punctuation and capitalization. Set language=da.",
-      "languages": [
-        "da"
-      ],
-      "size_mb": 706,
-      "url": "https://huggingface.co/KlangAI/pianissimo-da-gguf/resolve/8527d8f1b0ecbcc126692828801fdd98fb7864bd/pianissimo-da-Q8_0.gguf",
-      "recommended_hardware": "CPU or GPU on a supported machine. GPU acceleration optional.",
-      "sha256": "37ba52ff29ce3d03e202df15fc80cf41653918eceb97a28694bf7675918b0cfb",
-      "category": "regional",
-      "group_id": "parakeet"
-    },
-    {
-      "id": "pianissimo-sv",
-      "provider_id": "parakeet",
-      "name": "Klang Pianissimo (Swedish) Q8_0",
-      "description": "Klang AI's Swedish fine-tune of Parakeet TDT 0.6B v3, in the publisher-recommended Q8_0 GGUF format. Supports punctuation and capitalization. Set language=sv.",
-      "languages": [
-        "sv"
-      ],
-      "size_mb": 706,
-      "url": "https://huggingface.co/KlangAI/pianissimo-sv-gguf/resolve/3db1f0f9e0e8a26cf367416f5238420728332874/pianissimo-sv-Q8_0.gguf",
-      "recommended_hardware": "CPU or GPU on a supported machine. GPU acceleration optional.",
-      "sha256": "47bf6b32ee2ae7aa284815e08043b69cd3fc332ab7b532a7e7e854cae135da91",
-      "category": "regional",
-      "group_id": "parakeet"
-    },
-    {
-      "id": "parakeet-ultra",
-      "provider_id": "parakeet",
-      "name": "Parakeet Ultra",
-      "description": "Moondream's post-trained Parakeet TDT 0.6B v3. Supports 25 European languages with automatic language detection, punctuation and capitalization.",
-      "languages": [
-        "bg",
-        "cs",
-        "da",
-        "de",
-        "el",
-        "en",
-        "es",
-        "et",
-        "fi",
-        "fr",
-        "hr",
-        "hu",
-        "it",
-        "lt",
-        "lv",
-        "mt",
-        "nl",
-        "pl",
-        "pt",
-        "ro",
-        "ru",
-        "sk",
-        "sl",
-        "sv",
-        "uk"
-      ],
-      "size_mb": 707,
-      "url": "https://huggingface.co/handy-computer/parakeet-ultra-gguf/resolve/a1539be1b849ea7463b88343e5277b373d0c4ea9/parakeet-ultra-Q8_0.gguf",
-      "recommended_hardware": "Any supported machine. Fast on CPU; GPU acceleration optional.",
-      "sha256": "007a59761e9258779f189df396b50d12b83bb5b79e66df4b955c230d2f2a0a59",
-      "category": "community",
-      "group_id": "parakeet"
-    },
-    {
-      "id": "parakeet-tdt-0.6b-v3",
-      "provider_id": "parakeet",
-      "name": "Parakeet TDT 0.6B v3",
-      "description": "NVIDIA's multilingual Parakeet TDT 0.6B v3: 25 European languages with automatic language detection, punctuation and capitalization.",
-      "languages": [
-        "bg",
-        "cs",
-        "da",
-        "de",
-        "el",
-        "en",
-        "es",
-        "et",
-        "fi",
-        "fr",
-        "hr",
-        "hu",
-        "it",
-        "lt",
-        "lv",
-        "mt",
-        "nl",
-        "pl",
-        "pt",
-        "ro",
-        "ru",
-        "sk",
-        "sl",
-        "sv",
-        "uk"
-      ],
-      "size_mb": 706,
-      "url": "https://huggingface.co/handy-computer/parakeet-tdt-0.6b-v3-gguf/resolve/d8d8c32cb2017c57e5307767343e97870f8a7f53/parakeet-tdt-0.6b-v3-Q8_0.gguf",
-      "recommended_hardware": "Any supported machine. Fast on CPU; GPU acceleration optional.",
-      "sha256": "5859f77944efcd8eafa23a6350731960b2b55b2203df51f319665c807d802cc7",
-      "category": "canonical",
-      "group_id": "parakeet"
-    },
-    {
-      "id": "parakeet-tdt-0.6b-v2",
-      "provider_id": "parakeet",
-      "name": "Parakeet TDT 0.6B v2 (English)",
-      "description": "NVIDIA's English Parakeet TDT 0.6B v2. High-accuracy English transcription with punctuation and capitalization.",
-      "languages": [
-        "en"
-      ],
-      "size_mb": 696,
-      "url": "https://huggingface.co/handy-computer/parakeet-tdt-0.6b-v2-gguf/resolve/58239cf6d0ecb0af921e7936c1e5e0a8dba91dbb/parakeet-tdt-0.6b-v2-Q8_0.gguf",
-      "recommended_hardware": "Any supported machine. Fast on CPU; GPU acceleration optional.",
-      "sha256": "f0d0e99cebb6d3b83f1f7069b82b5d3c2e39a54545b0da039cb4bafd9c4e5caa",
-      "category": "canonical",
-      "group_id": "parakeet"
-    },
-    {
-      "id": "parakeet-tdt_ctc-110m",
-      "provider_id": "parakeet",
-      "name": "Parakeet TDT-CTC 110M (English)",
-      "description": "NVIDIA's small English Parakeet. Very fast with low memory use, at somewhat lower accuracy than the 0.6B models.",
-      "languages": [
-        "en"
-      ],
-      "size_mb": 130,
-      "url": "https://huggingface.co/handy-computer/parakeet-tdt_ctc-110m-gguf/resolve/1c3f0d5378fdd358905cc410a93ed9e64f52d170/parakeet-tdt_ctc-110m-Q8_0.gguf",
-      "recommended_hardware": "Any supported machine, including low-power laptops.",
-      "sha256": "7dd44c74a331d788a4e5f8b16913b3feb29ced22cf5613aad0e0f6cd30516296",
-      "category": "canonical",
-      "group_id": "parakeet"
-    },
-    {
       "id": "nemotron-3.5-asr-streaming-0.6b",
       "provider_id": "parakeet",
       "name": "Nemotron 3.5 ASR Streaming 0.6B",
@@ -663,7 +663,7 @@
       "recommended_hardware": "Any supported machine. Fast on CPU; GPU acceleration optional. Best with daemon running.",
       "sha256": "b94545b313b3223fda7b2857a52681da813935c2127643d1e9ff0c23d988089c",
       "category": "canonical",
-      "group_id": "parakeet",
+      "group_id": "nemotron",
       "streaming": true
     },
     {
@@ -703,7 +703,7 @@
       "recommended_hardware": "Any supported machine. Fast on CPU; GPU acceleration optional. Best with daemon running.",
       "sha256": "53af479a0b724cf53a4c60931bac1808f5cee6d3c0fe52bbd29a310ad8fd662c",
       "category": "canonical",
-      "group_id": "parakeet",
+      "group_id": "nemotron",
       "streaming": true
     },
     {
@@ -719,7 +719,7 @@
       "recommended_hardware": "Any supported machine. Fast on CPU; GPU acceleration optional. Best with daemon running.",
       "sha256": "90d8c89714cd31efc88be62a40c6b2bea57e0cc2063af1ffe2c28f1a228ca110",
       "category": "canonical",
-      "group_id": "parakeet",
+      "group_id": "nemotron",
       "streaming": true
     },
     {

@@ -67,6 +67,27 @@ class RegistryTests(unittest.TestCase):
             self.assertIn(model["provider_id"], {"parakeet", "moonshine", "voxtral"})
             self.assertTrue(model["url"].endswith(".gguf"), model["id"])
 
+    def test_local_group_ordering(self):
+        groups = []
+        for model in self.current["models"]:
+            if not groups or groups[-1] != model["group_id"]:
+                groups.append(model["group_id"])
+        self.assertEqual(
+            groups,
+            [
+                "parakeet",
+                "ggerganov",
+                "distil-whisper",
+                "klang",
+                "kblab",
+                "nbailab",
+                "finnish-nlp",
+                "nemotron",
+                "moonshine",
+                "voxtral",
+            ],
+        )
+
 
 if __name__ == "__main__":
     unittest.main()
