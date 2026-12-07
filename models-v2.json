@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-04",
+  "updated": "2026-12-07",
   "models": [
     {
       "id": "parakeet-ultra",
@@ -825,6 +825,34 @@
       "category": "canonical",
       "group_id": "voxtral",
       "streaming": true
+    },
+    {
+      "id": "transcribe-2.0",
+      "provider_id": "cohere",
+      "name": "Cohere Transcribe 2",
+      "description": "Cohere's 2B offline speech recognizer. Detects 14 languages; choose verbatim or clean transcripts.",
+      "languages": ["ar", "de", "el", "en", "es", "fr", "it", "ja", "ko", "nl", "pl", "pt", "vi", "zh"],
+      "size_mb": 2244,
+      "url": "https://huggingface.co/handy-computer/cohere-transcribe-2.0-gguf/resolve/c5ee570b152bafdede71a08da15a10526d889209/cohere-transcribe-2.0-Q8_0.gguf",
+      "recommended_hardware": "Allow memory for 2.2 GiB of weights plus inference buffers. Choose Nano for smaller machines.",
+      "sha256": "5541edf296d1c2eac72aa299d653ad750dc1161c8986e1a3df560c3f1507d9ca",
+      "category": "canonical",
+      "group_id": "cohere",
+      "streaming": false
+    },
+    {
+      "id": "transcribe-2.0-nano",
+      "provider_id": "cohere",
+      "name": "Cohere Transcribe 2 Nano",
+      "description": "The smaller 450M Cohere Transcribe 2 model. The same 14 languages and transcript styles with a smaller download.",
+      "languages": ["ar", "de", "el", "en", "es", "fr", "it", "ja", "ko", "nl", "pl", "pt", "vi", "zh"],
+      "size_mb": 504,
+      "url": "https://huggingface.co/handy-computer/cohere-transcribe-2.0-nano-gguf/resolve/e964315c3683c5c767418452ccce0819f455ac11/cohere-transcribe-2.0-nano-Q8_0.gguf",
+      "recommended_hardware": "A smaller model for CPU dictation on laptops.",
+      "sha256": "2afb16bce03e75f2c25aefc3dbc0eaba8734a98a6ddb3bba50147d6b6fcbcd89",
+      "category": "canonical",
+      "group_id": "cohere",
+      "streaming": false
     }
   ]
 }
