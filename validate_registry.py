@@ -39,6 +39,7 @@ def validate(current, legacy):
                 "parakeet": ".gguf",
                 "moonshine": ".gguf",
                 "voxtral": ".gguf",
+                "cohere": ".gguf",
             }.get(provider)
             if extension is None:
                 raise ValueError(f"{model_id}: unsupported provider {provider}")

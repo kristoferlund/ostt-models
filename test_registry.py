@@ -90,6 +90,7 @@ class RegistryTests(unittest.TestCase):
                 "nemotron",
                 "moonshine",
                 "voxtral",
+                "cohere",
             ],
         )
 
