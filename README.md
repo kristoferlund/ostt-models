@@ -26,6 +26,16 @@ Default local model registry for [OSTT](https://ostt.app). Models in this reposi
 
 Models are grouped by publisher and model family, with compact alternatives after the full-precision models.
 
+## Klang Pianissimo Norwegian (2026-12-17)
+
+`parakeet/pianissimo-no` uses Klang AI's [recommended Q8_0 GGUF](https://huggingface.co/KlangAI/pianissimo-no-gguf) (710 MiB, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). The [Norwegian model](https://huggingface.co/KlangAI/pianissimo-no) supports both written standards in one download. Bokmål is the default.
+
+```sh
+ostt model local download pianissimo-no
+ostt transcribe audio.wav -m parakeet/pianissimo-no --param language=nb  # Bokmål
+ostt transcribe audio.wav -m parakeet/pianissimo-no --param language=nn  # Nynorsk
+```
+
 ## Streaming Models (2026-12-04)
 
 Added streaming-capable GGUF models to `models-v2.json` across three engines supported by `transcribe.cpp` (`parakeet`, `moonshine`, and `voxtral`), each marked with `"streaming": true`:

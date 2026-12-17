@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-07",
+  "updated": "2026-12-17",
   "models": [
     {
       "id": "parakeet-ultra",
@@ -362,6 +362,23 @@
       "url": "https://huggingface.co/KlangAI/pianissimo-da-gguf/resolve/8527d8f1b0ecbcc126692828801fdd98fb7864bd/pianissimo-da-Q8_0.gguf",
       "recommended_hardware": "CPU or GPU on a supported machine. GPU acceleration optional.",
       "sha256": "37ba52ff29ce3d03e202df15fc80cf41653918eceb97a28694bf7675918b0cfb",
+      "category": "regional",
+      "group_id": "klang"
+    },
+    {
+      "id": "pianissimo-no",
+      "provider_id": "parakeet",
+      "name": "Klang Pianissimo (Norwegian) Q8_0",
+      "description": "Klang AI's Norwegian fine-tune of Parakeet TDT 0.6B v3, in the publisher-recommended Q8_0 GGUF format. Use language=nb for Bokmål (default) or language=nn for Nynorsk.",
+      "languages": [
+        "no",
+        "nb",
+        "nn"
+      ],
+      "size_mb": 710,
+      "url": "https://huggingface.co/KlangAI/pianissimo-no-gguf/resolve/5ed9d63ae367a4e9d8e0136452d63882c1bbecf8/pianissimo-no-Q8_0.gguf",
+      "recommended_hardware": "CPU or GPU on a supported machine. GPU acceleration optional.",
+      "sha256": "e33a1bf0a7d833e8abb83e734437962f9e8799785f1d4f7af8dc1bd86cb12f66",
       "category": "regional",
       "group_id": "klang"
     },
