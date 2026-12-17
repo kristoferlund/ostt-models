@@ -53,16 +53,19 @@ class RegistryTests(unittest.TestCase):
 
     def test_pianissimo_uses_parakeet_and_language_specific_recommended_gguf(self):
         models = {model["id"]: model for model in self.current["models"]}
-        for language in ("da", "sv"):
-            model_id = f"pianissimo-{language}"
+        for suffix, languages in (("da", ["da"]), ("no", ["no", "nb", "nn"]), ("sv", ["sv"])):
+            model_id = f"pianissimo-{suffix}"
             with self.subTest(model=model_id):
                 model = models[model_id]
                 self.assertEqual(model["provider_id"], "parakeet")
-                self.assertEqual(model["languages"], [language])
+                self.assertEqual(model["group_id"], "klang")
+                self.assertEqual(model["languages"], languages)
                 repo, _, filename = artifact_parts(model)
                 self.assertEqual(repo, f"KlangAI/{model_id}-gguf")
                 self.assertEqual(filename, f"{model_id}-Q8_0.gguf")
-                self.assertIn(f"language={language}", model["description"])
+                # Norwegian has two output standards; "no" is for discovery.
+                for language in ("nb", "nn") if suffix == "no" else (suffix,):
+                    self.assertIn(f"language={language}", model["description"])
 
 
     def test_streaming_entries_use_supported_gguf_engines(self):
